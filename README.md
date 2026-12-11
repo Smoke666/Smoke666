@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Smoke666
-- 👀 I’m interested in all data project, CRM project.
+- 👀 I’m interested in all data , Give your data
 - 📫 How to reach me thomas@les-henry.fr
 
 <!---
